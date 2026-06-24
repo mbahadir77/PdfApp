@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/yt_background_dark"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="PDF EKLE"
+            android:textAlignment="center"
+            android:textColor="@color/yt_gold"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.1" />
+
+        <LinearLayout
+            android:id="@+id/boxUpload"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:background="@drawable/bg_upload_dash"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="32dp">
+
+            <ImageView
+                android:layout_width="56dp"
+                android:layout_height="56dp"
+                android:src="@drawable/ic_add"
+                app:tint="@color/yt_gold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="PDF dosyanızı seçin"
+                android:textColor="@color/yt_text_primary"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="veya sürükleyip bırakın"
+                android:textColor="@color/yt_text_secondary"
+                android:textSize="14sp" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnSelectFile"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/bg_btn_primary"
+                android:paddingHorizontal="24dp"
+                android:text="Dosya Seç"
+                android:textAllCaps="false"
+                android:textColor="@color/yt_gold"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="İsim"
+            android:textColor="@color/yt_text_secondary"
+            android:textSize="14sp" />
+
+        <EditText
+            android:id="@+id/etPdfTitle"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_input_glass"
+            android:hint="PDF başlığı"
+            android:inputType="textPersonName"
+            android:paddingHorizontal="16dp"
+            android:textColor="@color/yt_text_primary"
+            android:textColorHint="@color/yt_text_secondary" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Kategori"
+            android:textColor="@color/yt_text_secondary"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/tvCategorySelector"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_input_glass"
+            android:gravity="center_vertical"
+            android:hint="Kategori seçin"
+            android:paddingHorizontal="16dp"
+            android:textColor="@color/yt_text_primary"
+            android:textColorHint="@color/yt_text_secondary"
+            app:drawableEndCompat="@drawable/ic_home"
+            app:drawableTint="@color/yt_gold" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Sayfa Sayısı"
+            android:textColor="@color/yt_text_secondary"
+            android:textSize="14sp" />
+
+        <EditText
+            android:id="@+id/etPageCount"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_input_glass"
+            android:hint="Örn: 502"
+            android:inputType="number"
+            android:paddingHorizontal="16dp"
+            android:textColor="@color/yt_text_primary"
+            android:textColorHint="@color/yt_text_secondary" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Açıklama (İsteğe Bağlı)"
+            android:textColor="@color/yt_text_secondary"
+            android:textSize="14sp" />
+
+        <EditText
+            android:id="@+id/etDescription"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_input_glass"
+            android:gravity="top|start"
+            android:hint="Kısa bir açıklama ekleyin..."
+            android:inputType="textMultiLine"
+            android:padding="16dp"
+            android:textColor="@color/yt_text_primary"
+            android:textColorHint="@color/yt_text_secondary" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Çevrimdışı kullanım için indirilebilir olsun"
+                android:textColor="@color/yt_text_primary"
+                android:textSize="14sp" />
+
+            <Switch
+                android:id="@+id/switchOffline"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:thumbTint="@color/yt_gold"
+                android:trackTint="@color/yt_glass_fill" />
+        </LinearLayout>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnSubmitPdf"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginTop="32dp"
+            android:layout_marginBottom="40dp"
+            android:background="@drawable/bg_btn_primary"
+            android:text="Sisteme Yükle"
+            android:textAllCaps="false"
+            android:textColor="@color/yt_gold"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+</ScrollView>

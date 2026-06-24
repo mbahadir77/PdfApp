@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.YildirimTechPDF" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Marka Renklerini Temaya Bağlıyoruz -->
+        <item name="colorPrimary">@color/yt_primary</item>
+        <item name="colorOnPrimary">@color/yt_text_primary</item>
+        <item name="colorSurface">@color/yt_surface</item>
+        <item name="android:windowBackground">@color/yt_background_dark</item>
+
+        <!-- Bildirim Çubuğu (Status Bar) ve Alt Gezinme Çubuğu Rengi -->
+        <item name="android:statusBarColor">@color/yt_background_dark</item>
+        <item name="android:navigationBarColor">@color/yt_background_dark</item>
+    </style>
+
+    <style name="Theme.YildirimTechPDF" parent="Base.Theme.YildirimTechPDF" />
+</resources>

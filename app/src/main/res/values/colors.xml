@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- YILDIRIM TECH ROYAL EMBER PALETİ -->
+
+    <!-- Ana Arka Plan Rengi (Derin ve karanlık siyahımsı yeşil) -->
+    <color name="yt_background_dark">#0A1110</color>
+
+    <!-- Kartlar ve Zeminler için (Koyu Orman Yeşili) -->
+    <color name="yt_surface">#013F4A</color>
+
+    <!-- Marka Rengi ve Vurgular (Neonumsu Turkuaz/Zümrüt) -->
+    <color name="yt_primary">#068562</color>
+
+    <!-- İkincil Vurgu (Altın sarısı detaylar, rozetler için) -->
+    <color name="yt_gold">#D4AF37</color>
+
+    <!-- Metin Renkleri -->
+    <color name="yt_text_primary">#F8F9FA</color>
+    <color name="yt_text_secondary">#A0AAB2</color>
+
+    <!-- Glassmorphism (Cam) Şeffaflık Renkleri -->
+    <color name="yt_glass_fill">#1AFFFFFF</color> <!-- %10 Şeffaf Beyaz -->
+    <color name="yt_glass_stroke">#33FFFFFF</color> <!-- %20 Şeffaf Beyaz Sınır -->
+</resources>
