@@ -3,7 +3,7 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/yt_background_dark"
+    android:background="@drawable/bg_premium_dark"
     android:fillViewport="true">
 
     <androidx.constraintlayout.widget.ConstraintLayout
@@ -45,7 +45,7 @@
             android:textColor="@color/yt_text_primary"
             android:textColorHint="@color/yt_text_secondary"
             app:drawableStartCompat="@drawable/ic_search"
-            app:drawableTint="@color/yt_gold"
+
             app:layout_constraintTop_toBottomOf="@id/tvSubGreeting" />
         <HorizontalScrollView
             android:id="@+id/scrollCategories"
@@ -78,7 +78,7 @@
                     android:background="@drawable/bg_input_glass"
                     android:paddingHorizontal="20dp"
                     android:paddingVertical="8dp"
-                    android:text="Teknoloji"
+                    android:text="Tefsir"
                     android:textColor="@color/yt_text_primary" />
 
                 <TextView
@@ -88,7 +88,7 @@
                     android:background="@drawable/bg_input_glass"
                     android:paddingHorizontal="20dp"
                     android:paddingVertical="8dp"
-                    android:text="Yapay Zeka"
+                    android:text="Kelam"
                     android:textColor="@color/yt_text_primary" />
 
                 <TextView
@@ -98,7 +98,7 @@
                     android:background="@drawable/bg_input_glass"
                     android:paddingHorizontal="20dp"
                     android:paddingVertical="8dp"
-                    android:text="İnovasyon"
+                    android:text="Belagat"
                     android:textColor="@color/yt_text_primary" />
 
                 <TextView

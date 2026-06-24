@@ -35,8 +35,7 @@ android {
     }
 }
 
-// KRİTİK DEĞİŞİKLİK: kotlinOptions'u 'android' bloğunun dışına,
-// dosyanın en altına taşıdık! Artık global bir Kotlin konfigürasyonu olarak çalışacak.
+
 kotlin {
     jvmToolchain(11)
 }
@@ -49,7 +48,6 @@ dependencies {
     implementation(libs.androidx.activity.ktx)
     implementation(libs.androidx.navigation.fragment.ktx)
     implementation(libs.androidx.navigation.ui.ktx)
-
     testImplementation("junit:junit:4.13.2")
     androidTestImplementation("androidx.test.ext:junit:1.1.5")
     androidTestImplementation("androidx.test.espresso:espresso-core:3.5.1")
