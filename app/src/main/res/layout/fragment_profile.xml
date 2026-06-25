@@ -7,7 +7,6 @@
     android:background="@drawable/bg_premium_dark"
     android:padding="20dp">
 
-    <!-- Üst Başlık -->
     <TextView
         android:id="@+id/tvProfileTitle"
         android:layout_width="wrap_content"
@@ -20,15 +19,14 @@
         app:layout_constraintTop_toTopOf="parent"
         android:layout_marginTop="16dp"/>
 
-    <!-- Profil Kartı -->
     <androidx.cardview.widget.CardView
         android:id="@+id/cardProfileInfo"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:layout_marginTop="24dp"
-        app:cardBackgroundColor="#1A1A1A"
+        app:cardBackgroundColor="@color/yt_surface"
         app:cardCornerRadius="20dp"
-        app:cardElevation="0dp"
+        app:cardElevation="12dp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/tvProfileTitle">
@@ -38,7 +36,6 @@
             android:layout_height="wrap_content"
             android:padding="20dp">
 
-            <!-- Profil Fotoğrafı (Şimdilik standart ikon, sonra yuvarlak resim yaparız) -->
             <ImageView
                 android:id="@+id/ivProfileImage"
                 android:layout_width="70dp"
@@ -49,14 +46,13 @@
                 app:layout_constraintTop_toTopOf="parent"
                 app:layout_constraintBottom_toBottomOf="parent"/>
 
-            <!-- İsim ve Ünvan -->
             <TextView
                 android:id="@+id/tvUserName"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_marginStart="16dp"
                 android:text="Bahadır Yıldırım"
-                android:textColor="#FFFFFF"
+                android:textColor="@color/yt_text_primary"
                 android:textSize="20sp"
                 android:textStyle="bold"
                 app:layout_constraintStart_toEndOf="@id/ivProfileImage"
@@ -69,27 +65,26 @@
                 android:layout_marginStart="16dp"
                 android:layout_marginTop="4dp"
                 android:text="Yıldırım Technologies"
-                android:textColor="@color/yt_text_secondary"
+                android:textColor="@color/yt_primary"
                 android:textSize="14sp"
+                android:textStyle="bold"
                 app:layout_constraintStart_toEndOf="@id/ivProfileImage"
                 app:layout_constraintTop_toBottomOf="@id/tvUserName" />
 
         </androidx.constraintlayout.widget.ConstraintLayout>
     </androidx.cardview.widget.CardView>
 
-    <!-- İstatistikler -->
     <LinearLayout
         android:id="@+id/layoutStats"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:layout_marginTop="24dp"
+        android:layout_marginTop="32dp"
         android:orientation="horizontal"
         android:weightSum="2"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/cardProfileInfo">
 
-        <!-- Kitaplık -->
         <LinearLayout
             android:layout_width="0dp"
             android:layout_height="wrap_content"
@@ -102,7 +97,7 @@
                 android:layout_height="wrap_content"
                 android:text="14"
                 android:textColor="@color/yt_gold"
-                android:textSize="24sp"
+                android:textSize="28sp"
                 android:textStyle="bold" />
 
             <TextView
@@ -113,7 +108,6 @@
                 android:textSize="14sp" />
         </LinearLayout>
 
-        <!-- Favoriler -->
         <LinearLayout
             android:layout_width="0dp"
             android:layout_height="wrap_content"
@@ -126,7 +120,7 @@
                 android:layout_height="wrap_content"
                 android:text="8"
                 android:textColor="@color/yt_gold"
-                android:textSize="24sp"
+                android:textSize="28sp"
                 android:textStyle="bold" />
 
             <TextView
@@ -138,31 +132,32 @@
         </LinearLayout>
     </LinearLayout>
 
-    <!-- Ayarlar Butonu -->
     <Button
         android:id="@+id/btnSettings"
         android:layout_width="0dp"
         android:layout_height="60dp"
         android:layout_marginTop="40dp"
-        android:backgroundTint="#1A1A1A"
+        android:backgroundTint="@color/yt_primary"
         android:text="Hesap Ayarları"
-        android:textColor="#FFFFFF"
+        android:textColor="@color/yt_text_primary"
         android:textSize="16sp"
+        android:textStyle="bold"
         app:cornerRadius="15dp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/layoutStats" />
 
-    <!-- Çıkış Butonu -->
     <Button
         android:id="@+id/btnLogout"
         android:layout_width="0dp"
         android:layout_height="60dp"
         android:layout_marginTop="16dp"
-        android:backgroundTint="#2A0B0B"
+        android:backgroundTint="@color/yt_surface"
         android:text="Güvenli Çıkış"
         android:textColor="#FF4C4C"
         android:textSize="16sp"
+        app:strokeColor="#FF4C4C"
+        app:strokeWidth="1dp"
         app:cornerRadius="15dp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
